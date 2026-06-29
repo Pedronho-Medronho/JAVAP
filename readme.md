@@ -1,9 +1,6 @@
-# Titulo Bombastico
+# Top 10 comidas
 
-## top 3 herois
-
-- faisca maqueen 
-- Quim Barreiros
-
-~~esta lista é a melhor~~
+1. Bacalhau
+2. Carne
+3. Alheira
 
